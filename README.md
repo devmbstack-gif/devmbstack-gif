@@ -1,5 +1,5 @@
 <h1 align="center">
-🚀 MB Stack
+ MB Stack
 </h1>
 
 <h3 align="center">
